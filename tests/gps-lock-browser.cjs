@@ -28,6 +28,9 @@ function contrast(a,b){
     assert.equal(await badge.getAttribute('role'),null);
     const style=await badge.evaluate(e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return {background:s.backgroundColor,color:s.color,size:s.fontSize,padding:s.padding,radius:s.borderRadius,display:s.display,left:r.left,right:r.right,margin:s.marginLeft};});
     assert.ok(style.left>=0&&style.right<=width,`badge overflow: ${test.name} ${width}`);
+    const time=await page.locator('.time-value').boundingBox(),zone=await page.locator('.time-zone').boundingBox(),lock=await badge.boundingBox();
+    assert.ok(time.x+time.width<=zone.x+.5&&zone.x+zone.width<=lock.x+.5,'clock, timezone and badge ordered on one line');
+    assert.ok(Math.max(time.y,zone.y,lock.y)<Math.min(time.y+time.height,zone.y+zone.height,lock.y+lock.height),'clock, timezone and badge share one line');
     assert.equal(style.radius,'5px');assert.equal(style.padding,'2px 5px');assert.equal(style.margin,'4px');assert.equal(style.display,'inline-block');
     const expected=await page.evaluate(state=>{const e=document.createElement('i');e.style.backgroundColor=state==='pending'?'#f4c542':getComputedStyle(document.documentElement).getPropertyValue(state==='locked'?'--firmware-status-bg-color-positive':'--firmware-status-bg-color-negative');document.body.append(e);const color=getComputedStyle(e).backgroundColor;e.remove();return color;},test.state);
     assert.equal(style.background,expected);

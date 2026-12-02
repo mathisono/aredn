@@ -1,6 +1,8 @@
 # WhenAndWhere GUI qualification
 
-Current production candidate: `9c3b8c10638e0a60f2b3cd93633a225b730ec60e`.
+Current production candidate: `9007f4a27903178b996f45dbbf90b1cd5f4acf3e`.
+
+Latest: [one-line clock/PST/lock adjustment](validation/time-status-inline-20261201/RESULTS.md), deployed to HUB-5 with fresh screenshots.
 
 See the [2026-12-01 native validation and HUB-5 deployment report](validation/whenandwhere-20261201/RESULTS.md) for current behavior, results, fresh screenshots, limitations and rollback. This documentation/tests/images branch is separate from upstream PR #3032.
 

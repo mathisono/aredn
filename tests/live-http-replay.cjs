@@ -34,6 +34,9 @@ function contrast(a,b){const lum=s=>(s.match(/[\d.]+/g)||[]).slice(0,3).map(Numb
    const timezone=await health.locator('.time-zone').textContent();assert.equal(timezone,timezone.toUpperCase());
    const styles=await page.evaluate(()=>{const a=getComputedStyle(document.querySelector('#health .ctrl>.t')),b=getComputedStyle(document.querySelector('.time-zone'));return ['fontSize','fontFamily','fontWeight','color'].map(k=>[a[k],b[k]]);});
    for(const [a,b]of styles)assert.equal(a,b);
+   const clock=await health.locator('.time-value').boundingBox(),zone=await health.locator('.time-zone').boundingBox(),lock=await health.locator('.time-sync-status').boundingBox();
+   assert.ok(clock.x+clock.width<=zone.x+.5&&zone.x+zone.width<=lock.x+.5&&lock.x+lock.width<=width+.5);
+   assert.ok(Math.max(clock.y,zone.y,lock.y)<Math.min(clock.y+clock.height,zone.y+zone.height,lock.y+lock.height),'actual HTTP clock/timezone/lock share a line');
    for(const badge of await health.locator('.time-sync-status,.gps-lock-status').all()){
     const box=await badge.boundingBox();assert.ok(box.x>=0&&box.x+box.width<=width);
     assert.equal(await badge.evaluate(e=>getComputedStyle(e).borderRadius),'5px');
