@@ -11,7 +11,8 @@ function contrast(a,b){
 }
 (async()=>{
  const browser=await chromium.launch({executablePath:process.env.CHROMIUM||'/usr/bin/chromium',headless:true,args:['--no-sandbox']});
- const rows=[],popupRows=[],errors=[],contrastIssues=[];
+ const rows=[],popupRows=[],errors=[],contrastIssues=[],contrastMeasurements=[];
+ const measure=(scope,theme,state,ratio)=>{const old=contrastMeasurements.find(x=>x.scope===scope&&x.theme===theme&&x.state===state);if(old)old.minimumRatio=Math.min(old.minimumRatio,ratio);else contrastMeasurements.push({scope,theme,state,minimumRatio:ratio});assert.ok(ratio>=4.5,`${scope} ${theme} ${state}: contrast ${ratio.toFixed(2)} < 4.5`);};
  try {
   for(const authenticated of [true,false]) for(const width of [320,375,768,960]) {
    const page=await browser.newPage({viewport:{width,height:1000}});
@@ -35,13 +36,14 @@ function contrast(a,b){
     const expected=await page.evaluate(state=>{const e=document.createElement('i');e.style.backgroundColor=state==='pending'?'#f4c542':getComputedStyle(document.documentElement).getPropertyValue(state==='locked'?'--firmware-status-bg-color-positive':'--firmware-status-bg-color-negative');document.body.append(e);const color=getComputedStyle(e).backgroundColor;e.remove();return color;},test.state);
     assert.equal(style.background,expected);
     const ratio=contrast(style.color,style.background);
+    measure('primary badge',theme,test.state,ratio);
     if(ratio<4.5&&!contrastIssues.some(i=>i.theme===theme&&i.state===test.state))contrastIssues.push({theme,state:test.state,ratio,foreground:style.color,background:style.background});
     const text=await page.locator('#health').innerText();
     assert.ok(!text.includes('Source:')&&!text.includes('/dev/tty'));
     const styles=await page.evaluate(()=>{const a=getComputedStyle(document.querySelector('#health .ctrl>.t')),b=getComputedStyle(document.querySelector('.time-zone'));return ['fontSize','fontFamily','fontWeight','color'].map(k=>[a[k],b[k]]);});
     for(const [a,b] of styles)assert.equal(a,b,'clock and timezone style unchanged');
     assert.equal(await page.locator('.time-zone').textContent(),'UTC');
-    if(test.gpsLabel){assert.equal(await page.locator('.gps-lock-status').textContent(),test.gpsLabel);assert.ok(await page.locator('.gps-lock-status').evaluate((e,s)=>e.classList.contains(s),test.gpsState));}
+    if(test.gpsLabel){assert.equal(await page.locator('.gps-lock-status').textContent(),test.gpsLabel);assert.ok(await page.locator('.gps-lock-status').evaluate((e,s)=>e.classList.contains(s),test.gpsState));const c=await page.locator('.gps-lock-status').evaluate(e=>({fg:getComputedStyle(e).color,bg:getComputedStyle(e).backgroundColor}));measure('secondary GPS badge',theme,test.gpsState,contrast(c.fg,c.bg));}
     else assert.equal(await page.locator('.gps-lock-status').count(),0);
     rows.push({name:test.name,width,theme,authenticated,passed:true});
     if(authenticated&&theme==='light'&&[375,960].includes(width)&&['gps-success','ntp-only','gps-disabled','pc-and-gps'].includes(test.name))await page.locator('article').screenshot({path:path.join(output,`fixture-status-${test.name}-${width}.png`)});
@@ -54,6 +56,7 @@ function contrast(a,b){
     const groups=page.locator('.time-status-details .cols');assert.equal(await groups.count(),6);
     for(const group of await groups.all())assert.equal(await group.locator('.i').count(),2);
     assert.equal(await page.locator('.time-status-details img,.time-status-details svg,.time-status-details script').count(),0);
+    for(const [selector,scope]of [['div:first-child','diagnostic value'],['div:last-child','diagnostic caption']]){const c=await cells.locator(selector).first().evaluate(e=>({fg:getComputedStyle(e).color,bg:getComputedStyle(document.querySelector('#ctrl-modal')).backgroundColor}));measure(scope,theme,'text',contrast(c.fg,c.bg));}
     for(const cell of await cells.all()) {
      const rects=await cell.locator('div:first-child').evaluate(e=>{const r=document.createRange();r.selectNodeContents(e);return [...r.getClientRects()].map(x=>({left:x.left,right:x.right}));});
      for(const r of rects)assert.ok(r.left>=-.5&&r.right<=width+.5,`diagnostic text clipped: ${test.name} ${width} ${JSON.stringify(r)}`);
@@ -109,7 +112,7 @@ function contrast(a,b){
   assert.equal(opens,3);assert.equal(await page.locator('[name=ntp_mode]').inputValue(),'0');
   await page.locator('#dialog-done').click();await page.clock.runFor(500);assert.equal(deletes,1);assert.equal(removedRoute,0);
   assert.deepEqual(errors,[]);
-  const summary={statusViews:rows.length,popupViews:popupRows.length,caseCount:cases.length,rows,popupRows,contrastIssues,
+  const summary={statusViews:rows.length,popupViews:popupRows.length,caseCount:cases.length,rows,popupRows,contrastIssues,contrastMeasurements,
    nativeInteractions:{healthRefreshes:refreshes,dialogOpens:opens,interceptedSettingsPuts:puts,cancelDeletes:deletes,removedRouteRequests:removedRoute,staticDialog:true,pendingSettingsPreserved:true,doneCancel:true},pageErrors:errors};
   fs.writeFileSync(path.join(output,'browser-summary.json'),JSON.stringify(summary,null,2)+'\n');
   console.log(`PASS: ${rows.length} status + ${popupRows.length} fixed-field popup views; native refresh/Done/Cancel and static dialog verified; no page errors`);

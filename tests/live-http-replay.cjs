@@ -7,7 +7,7 @@ const captions=['clock source','last clock update','last synchronization','synch
 function contrast(a,b){const lum=s=>(s.match(/[\d.]+/g)||[]).slice(0,3).map(Number).map(x=>x/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4).reduce((n,x,i)=>n+x*[.2126,.7152,.0722][i],0);const x=lum(a),y=lum(b);return(Math.max(x,y)+.05)/(Math.min(x,y)+.05);}
 (async()=>{
  const browser=await chromium.launch({executablePath:process.env.CHROMIUM||'/usr/bin/chromium',headless:true,args:['--no-sandbox']});
- const rows=[],contrastIssues=[],errors=[];
+ const rows=[],contrastIssues=[],contrastMeasurements=[],errors=[];
  try{
   for(const width of [320,375,768,960])for(const theme of ['light','dark','color-blind','high-contrast']){
    const page=await browser.newPage({viewport:{width,height:1000}});page.on('pageerror',e=>errors.push(e.message));await page.clock.install();
@@ -40,6 +40,7 @@ function contrast(a,b){const lum=s=>(s.match(/[\d.]+/g)||[]).slice(0,3).map(Numb
    for(const badge of await health.locator('.time-sync-status,.gps-lock-status').all()){
     const box=await badge.boundingBox();assert.ok(box.x>=0&&box.x+box.width<=width);
     assert.equal(await badge.evaluate(e=>getComputedStyle(e).borderRadius),'5px');
+    const c=await badge.evaluate(e=>({fg:getComputedStyle(e).color,bg:getComputedStyle(e).backgroundColor}));const ratio=contrast(c.fg,c.bg);assert.ok(ratio>=4.5,`${theme} badge contrast ${ratio}`);contrastMeasurements.push({width,theme,scope:'status badge',ratio,...c});
    }
    if([375,960].includes(width))await health.screenshot({path:path.join(root,`hub5-http-status-${theme}-${width}.png`)});
    await health.locator('.ctrl').click();await page.clock.runFor(100);
@@ -52,6 +53,7 @@ function contrast(a,b){const lum=s=>(s.match(/[\d.]+/g)||[]).slice(0,3).map(Numb
    for(const selector of ['.time-status-details .i div:first-child','.time-status-details .i div:last-child']){
     const colors=await page.locator(selector).first().evaluate(e=>({fg:getComputedStyle(e).color,bg:getComputedStyle(document.querySelector('#ctrl-modal')).backgroundColor}));
     const ratio=contrast(colors.fg,colors.bg);
+    assert.ok(ratio>=4.5,`${theme} diagnostic contrast ${ratio}`);contrastMeasurements.push({width,theme,selector,ratio,...colors});
     if(ratio<4.5&&!contrastIssues.some(x=>x.theme===theme&&x.selector===selector))contrastIssues.push({theme,selector,ratio,...colors});
    }
    const initial=await page.locator('.time-status-details').allTextContents();
@@ -70,7 +72,7 @@ function contrast(a,b){const lum=s=>(s.match(/[\d.]+/g)||[]).slice(0,3).map(Numb
    await page.close();
   }
   assert.deepEqual(errors,[]);
-  fs.writeFileSync(path.join(root,'http-replay-summary.json'),JSON.stringify({scope:'offline replay of fresh actual HUB-5 native HTTP/CSS; no live settings writes',statusViews:rows.length,popupViews:rows.length,rows,contrastIssues,pageErrors:errors},null,2)+'\n');
+  fs.writeFileSync(path.join(root,'http-replay-summary.json'),JSON.stringify({scope:'offline replay of fresh actual HUB-5 native HTTP/CSS; no live settings writes',statusViews:rows.length,popupViews:rows.length,rows,contrastIssues,contrastMeasurements,pageErrors:errors},null,2)+'\n');
   console.log(`PASS: ${rows.length} actual HTTP status/popup replay pairs; static snapshot, native health refresh and Done/Cancel; no page errors`);
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

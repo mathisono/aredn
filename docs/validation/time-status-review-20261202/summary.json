@@ -1,0 +1,936 @@
+{
+  "production_commit": "3603287bfed33db6e00b71351fd37739e38cfc3f",
+  "upstream_baseline": "c3fb154b808b10a29962c41a77302116ffaae7eb",
+  "production_diff": {
+    "files": 11,
+    "insertions": 844,
+    "deletions": 13
+  },
+  "host_native": {
+    "main": {
+      "actual_template_checks": 345,
+      "compile_removal_checks": 8
+    },
+    "installed-compatible": {
+      "actual_template_checks": 345,
+      "compile_removal_checks": 8
+    }
+  },
+  "target_native": {
+    "actual_template_checks": 345,
+    "compile_removal_checks": 8
+  },
+  "browser": {
+    "main": {
+      "statusViews": 1216,
+      "popupViews": 608,
+      "caseCount": 38,
+      "pageErrors": [],
+      "contrastIssues": [],
+      "contrastMeasurements": [
+        {
+          "scope": "primary badge",
+          "theme": "light",
+          "state": "pending",
+          "minimumRatio": 10.701000862941255
+        },
+        {
+          "scope": "diagnostic value",
+          "theme": "light",
+          "state": "text",
+          "minimumRatio": 14.297209287725707
+        },
+        {
+          "scope": "diagnostic caption",
+          "theme": "light",
+          "state": "text",
+          "minimumRatio": 9.098173664518741
+        },
+        {
+          "scope": "primary badge",
+          "theme": "dark",
+          "state": "pending",
+          "minimumRatio": 10.701000862941255
+        },
+        {
+          "scope": "diagnostic value",
+          "theme": "dark",
+          "state": "text",
+          "minimumRatio": 14.414323075441693
+        },
+        {
+          "scope": "diagnostic caption",
+          "theme": "dark",
+          "state": "text",
+          "minimumRatio": 16.697024189618787
+        },
+        {
+          "scope": "primary badge",
+          "theme": "color-blind",
+          "state": "pending",
+          "minimumRatio": 10.701000862941255
+        },
+        {
+          "scope": "diagnostic value",
+          "theme": "color-blind",
+          "state": "text",
+          "minimumRatio": 21
+        },
+        {
+          "scope": "diagnostic caption",
+          "theme": "color-blind",
+          "state": "text",
+          "minimumRatio": 21
+        },
+        {
+          "scope": "primary badge",
+          "theme": "high-contrast",
+          "state": "pending",
+          "minimumRatio": 10.701000862941255
+        },
+        {
+          "scope": "diagnostic value",
+          "theme": "high-contrast",
+          "state": "text",
+          "minimumRatio": 21
+        },
+        {
+          "scope": "diagnostic caption",
+          "theme": "high-contrast",
+          "state": "text",
+          "minimumRatio": 21
+        },
+        {
+          "scope": "primary badge",
+          "theme": "light",
+          "state": "error",
+          "minimumRatio": 8.430254363217758
+        },
+        {
+          "scope": "primary badge",
+          "theme": "dark",
+          "state": "error",
+          "minimumRatio": 8.430254363217758
+        },
+        {
+          "scope": "primary badge",
+          "theme": "color-blind",
+          "state": "error",
+          "minimumRatio": 5.640665164761891
+        },
+        {
+          "scope": "primary badge",
+          "theme": "high-contrast",
+          "state": "error",
+          "minimumRatio": 8.430254363217758
+        },
+        {
+          "scope": "primary badge",
+          "theme": "light",
+          "state": "locked",
+          "minimumRatio": 5.198831911681769
+        },
+        {
+          "scope": "primary badge",
+          "theme": "dark",
+          "state": "locked",
+          "minimumRatio": 8.013979165050923
+        },
+        {
+          "scope": "primary badge",
+          "theme": "color-blind",
+          "state": "locked",
+          "minimumRatio": 5.659143931248466
+        },
+        {
+          "scope": "primary badge",
+          "theme": "high-contrast",
+          "state": "locked",
+          "minimumRatio": 5.198831911681769
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "light",
+          "state": "locked",
+          "minimumRatio": 5.198831911681769
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "dark",
+          "state": "locked",
+          "minimumRatio": 8.013979165050923
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "color-blind",
+          "state": "locked",
+          "minimumRatio": 5.659143931248466
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "high-contrast",
+          "state": "locked",
+          "minimumRatio": 5.198831911681769
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "light",
+          "state": "error",
+          "minimumRatio": 8.430254363217758
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "dark",
+          "state": "error",
+          "minimumRatio": 8.430254363217758
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "color-blind",
+          "state": "error",
+          "minimumRatio": 5.640665164761891
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "high-contrast",
+          "state": "error",
+          "minimumRatio": 8.430254363217758
+        }
+      ]
+    },
+    "installed": {
+      "statusViews": 1216,
+      "popupViews": 608,
+      "caseCount": 38,
+      "pageErrors": [],
+      "contrastIssues": [],
+      "contrastMeasurements": [
+        {
+          "scope": "primary badge",
+          "theme": "light",
+          "state": "pending",
+          "minimumRatio": 10.701000862941255
+        },
+        {
+          "scope": "diagnostic value",
+          "theme": "light",
+          "state": "text",
+          "minimumRatio": 14.297209287725707
+        },
+        {
+          "scope": "diagnostic caption",
+          "theme": "light",
+          "state": "text",
+          "minimumRatio": 9.098173664518741
+        },
+        {
+          "scope": "primary badge",
+          "theme": "dark",
+          "state": "pending",
+          "minimumRatio": 10.701000862941255
+        },
+        {
+          "scope": "diagnostic value",
+          "theme": "dark",
+          "state": "text",
+          "minimumRatio": 14.414323075441693
+        },
+        {
+          "scope": "diagnostic caption",
+          "theme": "dark",
+          "state": "text",
+          "minimumRatio": 16.697024189618787
+        },
+        {
+          "scope": "primary badge",
+          "theme": "color-blind",
+          "state": "pending",
+          "minimumRatio": 10.701000862941255
+        },
+        {
+          "scope": "diagnostic value",
+          "theme": "color-blind",
+          "state": "text",
+          "minimumRatio": 21
+        },
+        {
+          "scope": "diagnostic caption",
+          "theme": "color-blind",
+          "state": "text",
+          "minimumRatio": 21
+        },
+        {
+          "scope": "primary badge",
+          "theme": "high-contrast",
+          "state": "pending",
+          "minimumRatio": 10.701000862941255
+        },
+        {
+          "scope": "diagnostic value",
+          "theme": "high-contrast",
+          "state": "text",
+          "minimumRatio": 21
+        },
+        {
+          "scope": "diagnostic caption",
+          "theme": "high-contrast",
+          "state": "text",
+          "minimumRatio": 21
+        },
+        {
+          "scope": "primary badge",
+          "theme": "light",
+          "state": "error",
+          "minimumRatio": 8.430254363217758
+        },
+        {
+          "scope": "primary badge",
+          "theme": "dark",
+          "state": "error",
+          "minimumRatio": 8.430254363217758
+        },
+        {
+          "scope": "primary badge",
+          "theme": "color-blind",
+          "state": "error",
+          "minimumRatio": 5.640665164761891
+        },
+        {
+          "scope": "primary badge",
+          "theme": "high-contrast",
+          "state": "error",
+          "minimumRatio": 8.430254363217758
+        },
+        {
+          "scope": "primary badge",
+          "theme": "light",
+          "state": "locked",
+          "minimumRatio": 5.198831911681769
+        },
+        {
+          "scope": "primary badge",
+          "theme": "dark",
+          "state": "locked",
+          "minimumRatio": 8.013979165050923
+        },
+        {
+          "scope": "primary badge",
+          "theme": "color-blind",
+          "state": "locked",
+          "minimumRatio": 5.659143931248466
+        },
+        {
+          "scope": "primary badge",
+          "theme": "high-contrast",
+          "state": "locked",
+          "minimumRatio": 5.198831911681769
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "light",
+          "state": "locked",
+          "minimumRatio": 5.198831911681769
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "dark",
+          "state": "locked",
+          "minimumRatio": 8.013979165050923
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "color-blind",
+          "state": "locked",
+          "minimumRatio": 5.659143931248466
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "high-contrast",
+          "state": "locked",
+          "minimumRatio": 5.198831911681769
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "light",
+          "state": "error",
+          "minimumRatio": 8.430254363217758
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "dark",
+          "state": "error",
+          "minimumRatio": 8.430254363217758
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "color-blind",
+          "state": "error",
+          "minimumRatio": 5.640665164761891
+        },
+        {
+          "scope": "secondary GPS badge",
+          "theme": "high-contrast",
+          "state": "error",
+          "minimumRatio": 8.430254363217758
+        }
+      ]
+    }
+  },
+  "actual_http_replay": {
+    "scope": "offline replay of fresh actual HUB-5 native HTTP/CSS; no live settings writes",
+    "statusViews": 16,
+    "popupViews": 16,
+    "pageErrors": [],
+    "contrastIssues": [],
+    "contrastMeasurements": [
+      {
+        "width": 320,
+        "theme": "light",
+        "scope": "status badge",
+        "ratio": 5.198831911681769,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(0, 117, 0)"
+      },
+      {
+        "width": 320,
+        "theme": "light",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 14.297209287725707,
+        "fg": "rgb(32, 32, 32)",
+        "bg": "rgb(240, 240, 240)"
+      },
+      {
+        "width": 320,
+        "theme": "light",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 9.098173664518741,
+        "fg": "rgb(64, 64, 64)",
+        "bg": "rgb(240, 240, 240)"
+      },
+      {
+        "width": 320,
+        "theme": "dark",
+        "scope": "status badge",
+        "ratio": 8.013979165050923,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(0, 85, 0)"
+      },
+      {
+        "width": 320,
+        "theme": "dark",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 14.414323075441693,
+        "fg": "rgb(224, 224, 224)",
+        "bg": "rgb(16, 16, 16)"
+      },
+      {
+        "width": 320,
+        "theme": "dark",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 16.697024189618787,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(16, 16, 16)"
+      },
+      {
+        "width": 320,
+        "theme": "color-blind",
+        "scope": "status badge",
+        "ratio": 5.659143931248466,
+        "fg": "rgb(26, 26, 26)",
+        "bg": "rgb(57, 148, 253)"
+      },
+      {
+        "width": 320,
+        "theme": "color-blind",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "width": 320,
+        "theme": "color-blind",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "width": 320,
+        "theme": "high-contrast",
+        "scope": "status badge",
+        "ratio": 5.198831911681769,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(0, 117, 0)"
+      },
+      {
+        "width": 320,
+        "theme": "high-contrast",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "width": 320,
+        "theme": "high-contrast",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "width": 375,
+        "theme": "light",
+        "scope": "status badge",
+        "ratio": 5.198831911681769,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(0, 117, 0)"
+      },
+      {
+        "width": 375,
+        "theme": "light",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 14.297209287725707,
+        "fg": "rgb(32, 32, 32)",
+        "bg": "rgb(240, 240, 240)"
+      },
+      {
+        "width": 375,
+        "theme": "light",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 9.098173664518741,
+        "fg": "rgb(64, 64, 64)",
+        "bg": "rgb(240, 240, 240)"
+      },
+      {
+        "width": 375,
+        "theme": "dark",
+        "scope": "status badge",
+        "ratio": 8.013979165050923,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(0, 85, 0)"
+      },
+      {
+        "width": 375,
+        "theme": "dark",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 14.414323075441693,
+        "fg": "rgb(224, 224, 224)",
+        "bg": "rgb(16, 16, 16)"
+      },
+      {
+        "width": 375,
+        "theme": "dark",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 16.697024189618787,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(16, 16, 16)"
+      },
+      {
+        "width": 375,
+        "theme": "color-blind",
+        "scope": "status badge",
+        "ratio": 5.659143931248466,
+        "fg": "rgb(26, 26, 26)",
+        "bg": "rgb(57, 148, 253)"
+      },
+      {
+        "width": 375,
+        "theme": "color-blind",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "width": 375,
+        "theme": "color-blind",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "width": 375,
+        "theme": "high-contrast",
+        "scope": "status badge",
+        "ratio": 5.198831911681769,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(0, 117, 0)"
+      },
+      {
+        "width": 375,
+        "theme": "high-contrast",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "width": 375,
+        "theme": "high-contrast",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "width": 768,
+        "theme": "light",
+        "scope": "status badge",
+        "ratio": 5.198831911681769,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(0, 117, 0)"
+      },
+      {
+        "width": 768,
+        "theme": "light",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 14.297209287725707,
+        "fg": "rgb(32, 32, 32)",
+        "bg": "rgb(240, 240, 240)"
+      },
+      {
+        "width": 768,
+        "theme": "light",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 9.098173664518741,
+        "fg": "rgb(64, 64, 64)",
+        "bg": "rgb(240, 240, 240)"
+      },
+      {
+        "width": 768,
+        "theme": "dark",
+        "scope": "status badge",
+        "ratio": 8.013979165050923,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(0, 85, 0)"
+      },
+      {
+        "width": 768,
+        "theme": "dark",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 14.414323075441693,
+        "fg": "rgb(224, 224, 224)",
+        "bg": "rgb(16, 16, 16)"
+      },
+      {
+        "width": 768,
+        "theme": "dark",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 16.697024189618787,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(16, 16, 16)"
+      },
+      {
+        "width": 768,
+        "theme": "color-blind",
+        "scope": "status badge",
+        "ratio": 5.659143931248466,
+        "fg": "rgb(26, 26, 26)",
+        "bg": "rgb(57, 148, 253)"
+      },
+      {
+        "width": 768,
+        "theme": "color-blind",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "width": 768,
+        "theme": "color-blind",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "width": 768,
+        "theme": "high-contrast",
+        "scope": "status badge",
+        "ratio": 5.198831911681769,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(0, 117, 0)"
+      },
+      {
+        "width": 768,
+        "theme": "high-contrast",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "width": 768,
+        "theme": "high-contrast",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "width": 960,
+        "theme": "light",
+        "scope": "status badge",
+        "ratio": 5.198831911681769,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(0, 117, 0)"
+      },
+      {
+        "width": 960,
+        "theme": "light",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 14.297209287725707,
+        "fg": "rgb(32, 32, 32)",
+        "bg": "rgb(240, 240, 240)"
+      },
+      {
+        "width": 960,
+        "theme": "light",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 9.098173664518741,
+        "fg": "rgb(64, 64, 64)",
+        "bg": "rgb(240, 240, 240)"
+      },
+      {
+        "width": 960,
+        "theme": "dark",
+        "scope": "status badge",
+        "ratio": 8.013979165050923,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(0, 85, 0)"
+      },
+      {
+        "width": 960,
+        "theme": "dark",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 14.414323075441693,
+        "fg": "rgb(224, 224, 224)",
+        "bg": "rgb(16, 16, 16)"
+      },
+      {
+        "width": 960,
+        "theme": "dark",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 16.697024189618787,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(16, 16, 16)"
+      },
+      {
+        "width": 960,
+        "theme": "color-blind",
+        "scope": "status badge",
+        "ratio": 5.659143931248466,
+        "fg": "rgb(26, 26, 26)",
+        "bg": "rgb(57, 148, 253)"
+      },
+      {
+        "width": 960,
+        "theme": "color-blind",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "width": 960,
+        "theme": "color-blind",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "width": 960,
+        "theme": "high-contrast",
+        "scope": "status badge",
+        "ratio": 5.198831911681769,
+        "fg": "rgb(240, 240, 240)",
+        "bg": "rgb(0, 117, 0)"
+      },
+      {
+        "width": 960,
+        "theme": "high-contrast",
+        "selector": ".time-status-details .i div:first-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "width": 960,
+        "theme": "high-contrast",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 21,
+        "fg": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "deployment": {
+    "installed": true,
+    "files": 3,
+    "configuration_hashes_preserved": 32,
+    "firewall_radio_boot_preserved": true,
+    "service_changes": {
+      "uhttpd/instance1": {
+        "before": {
+          "pid": 2761,
+          "running": true
+        },
+        "after": {
+          "pid": 9393,
+          "running": true
+        }
+      }
+    },
+    "gpsd_manager_reloaded": false,
+    "forced_clock_change": false,
+    "rollback": "sh /tmp/pr3032-review-contrast-20261202/rollback.sh"
+  },
+  "gpsd_recovery": {
+    "test": "actual live GPSD service stop/start",
+    "outage_observation": {
+      "state": "error",
+      "reason": "GPS receiver connection failed",
+      "source": {
+        "kind": "local",
+        "endpoint": "/dev/ttyACM0"
+      },
+      "checked_uptime": 186459
+    },
+    "recovered_observation": {
+      "state": "locked",
+      "reason": "GPS locked (3D fix)",
+      "source": {
+        "kind": "local",
+        "endpoint": "/dev/ttyACM0"
+      },
+      "checked_uptime": 186490
+    },
+    "outage_seconds_to_observation": 24,
+    "recovery_observation_seconds_from_start": 57,
+    "history_preserved": true,
+    "configuration_hashes_preserved": 32,
+    "source_files_preserved": true,
+    "firewall_radio_boot_preserved": true,
+    "changed_services": {
+      "gpsd/instance1": {
+        "before": {
+          "pid": 9938,
+          "running": true
+        },
+        "after": {
+          "pid": 10266,
+          "running": true
+        }
+      }
+    },
+    "manager_reload": false,
+    "forced_clock_change": false,
+    "physical_unplug_test": false
+  },
+  "ntp_query": {
+    "scope": "Actual BusyBox NTP query-only peer transport; not selected-source/daemon fault qualification",
+    "duration_seconds": 20,
+    "query_mode": "-w",
+    "callback_option_used": false,
+    "good_peer_response": true,
+    "fault_peer": "127.0.0.1, with UDP 123 verified unbound",
+    "history_preserved": true,
+    "configuration_hashes_preserved": 32,
+    "source_files_firewall_radio_boot_preserved": true,
+    "changed_services": {},
+    "remaining_ntpd_processes": false,
+    "forced_clock_change": false
+  },
+  "unmerged_pc_contract_probe": {
+    "isolated": true,
+    "actual_clock_or_cache_writes": false,
+    "observations": [
+      {
+        "clock_exit": 0,
+        "marker_written": true,
+        "successful_command_required": true
+      },
+      {
+        "clock_exit": 1,
+        "marker_written": true,
+        "successful_command_required": false
+      }
+    ],
+    "proposal_sha": "bead331f8cf1f09d209ce82233b4b068b11358aa"
+  },
+  "coverage_pending": [
+    "physical USB unplug/reconnect",
+    "selected network GPS",
+    "selected-source continual NTP faults",
+    "reboot/startup qualification",
+    "final merged #3058 combined UI and clock-setting tests"
+  ],
+  "gpsd_recovery_browser": {
+    "scope": "fully intercepted actual hub5 GPSD outage/recovery HTTP replay",
+    "pairs": 8,
+    "rows": [
+      {
+        "width": 375,
+        "theme": "light",
+        "healthRequests": 2,
+        "historyPreserved": true,
+        "errorAndRecovery": true
+      },
+      {
+        "width": 375,
+        "theme": "dark",
+        "healthRequests": 2,
+        "historyPreserved": true,
+        "errorAndRecovery": true
+      },
+      {
+        "width": 375,
+        "theme": "color-blind",
+        "healthRequests": 2,
+        "historyPreserved": true,
+        "errorAndRecovery": true
+      },
+      {
+        "width": 375,
+        "theme": "high-contrast",
+        "healthRequests": 2,
+        "historyPreserved": true,
+        "errorAndRecovery": true
+      },
+      {
+        "width": 960,
+        "theme": "light",
+        "healthRequests": 2,
+        "historyPreserved": true,
+        "errorAndRecovery": true
+      },
+      {
+        "width": 960,
+        "theme": "dark",
+        "healthRequests": 2,
+        "historyPreserved": true,
+        "errorAndRecovery": true
+      },
+      {
+        "width": 960,
+        "theme": "color-blind",
+        "healthRequests": 2,
+        "historyPreserved": true,
+        "errorAndRecovery": true
+      },
+      {
+        "width": 960,
+        "theme": "high-contrast",
+        "healthRequests": 2,
+        "historyPreserved": true,
+        "errorAndRecovery": true
+      }
+    ],
+    "pageErrors": []
+  }
+}

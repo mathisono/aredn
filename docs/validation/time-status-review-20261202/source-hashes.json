@@ -1,0 +1,23 @@
+{
+  "app/resource/css/user.css": {
+    "before": "7095ca0bec84cd9ba0c14334949a1dedeccc3a0fa398495bf7ca8cde8c478c90",
+    "after": "ffd6297a095c2092ed7696d3c60db7575299a704d52bb2779be1df6d20e78a9a",
+    "uid": 1000,
+    "gid": 1000,
+    "mode": "0o775"
+  },
+  "app/resource/css/admin.css": {
+    "before": "28838ad0ad0d4a341342bd1e94a24a3260966fd37b22dce65c89ebe98eee07cd",
+    "after": "68c5d0dc9c4f2d472fe96f585c8d95c02ecccb05deb53de43b6d22bbc8ad9c22",
+    "uid": 0,
+    "gid": 0,
+    "mode": "0o755"
+  },
+  "app/resource/css/themes/color-blind.css": {
+    "before": "ecd474267ce1654a8986deddb9fc68e57585a80220d982fc31a0e85cd2e4c5b3",
+    "after": "90885f4e900f35b77ca91f7149fb6f8391f02a174a1749f00dd53505387b26e8",
+    "uid": 0,
+    "gid": 0,
+    "mode": "0o755"
+  }
+}
