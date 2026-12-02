@@ -1,0 +1,114 @@
+{
+  "production_head": "9c3b8c10638e0a60f2b3cd93633a225b730ec60e",
+  "firmware": "4.26.10.0",
+  "files": {
+    "app/partial/health.ut": {
+      "before": "5d43467f4b6265bc49c9e03c3f8ca35f4878d7293255a3cf0241453ec06ecb03",
+      "after": "2f475f77c477eb42306d83184987d85da8eea08cfbe776a639b75c3207d6508d",
+      "changed": true,
+      "removed": false,
+      "preserved_mode": "0o775",
+      "preserved_uid": 1000,
+      "preserved_gid": 1000
+    },
+    "app/main/status/e/time.ut": {
+      "before": "32c0f6cfb5ef07cbcd1b60d6267a0c36191ddfff84b59e0f3dc43644c59b7af3",
+      "after": "af54fd92c739e4bf53a36637398e51b634169916e9cd8ecfa187f80f15851697",
+      "changed": true,
+      "removed": false,
+      "preserved_mode": "0o755",
+      "preserved_uid": 0,
+      "preserved_gid": 0
+    },
+    "app/resource/css/user.css": {
+      "before": "fa79bec52d981fe9f99f1b7cbc83aacb81a1d2e3f2e713694982c7bec6429e05",
+      "after": "fa79bec52d981fe9f99f1b7cbc83aacb81a1d2e3f2e713694982c7bec6429e05",
+      "changed": false,
+      "removed": false,
+      "preserved_mode": "0o775",
+      "preserved_uid": 1000,
+      "preserved_gid": 1000
+    },
+    "app/resource/css/admin.css": {
+      "before": "ad73ca739de54deb1566b424e48ecb8959fd3417910d096e422871be909d7d9b",
+      "after": "28838ad0ad0d4a341342bd1e94a24a3260966fd37b22dce65c89ebe98eee07cd",
+      "changed": true,
+      "removed": false,
+      "preserved_mode": "0o755",
+      "preserved_uid": 0,
+      "preserved_gid": 0
+    },
+    "usr/local/mgr/gps.uc": {
+      "before": "2301fd63a5b9f58a8be9fb1343cfbe6a2abd92163d1807fd6a1ff423bca3ba2b",
+      "after": "25f6654dbfb4be29ee92810f288b62a41e3e8801b93255ce2715d53674dccaba",
+      "changed": true,
+      "removed": false,
+      "preserved_mode": "0o755",
+      "preserved_uid": 1000,
+      "preserved_gid": 1000
+    },
+    "etc/cron.daily/update-clock": {
+      "before": "b6a6abaf9203bdbfd96bfa0ab59f7474365b06bb6dc239de29d8df3799f28203",
+      "after": "b6a6abaf9203bdbfd96bfa0ab59f7474365b06bb6dc239de29d8df3799f28203",
+      "changed": false,
+      "removed": false,
+      "preserved_mode": "0o775",
+      "preserved_uid": 1000,
+      "preserved_gid": 1000
+    },
+    "etc/hotplug.d/ntp/20-time-status": {
+      "before": "a53af02b0fb8fc00b97b3b4f6ed0571a1115477d579931967f16399307ac5b6c",
+      "after": "8727ea3286b7386f074872f3c4a74e54cbb10e9777cbcc2e2559ba94c1c66cc3",
+      "changed": true,
+      "removed": false,
+      "preserved_mode": "0o775",
+      "preserved_uid": 1000,
+      "preserved_gid": 1000
+    },
+    "usr/local/bin/aredn-time-status": {
+      "before": "bfc1f988fbeb408bdb12e1bfe37dc52edf577da27a23d0ec5fa7aae8125190f5",
+      "after": "d373e1efd481df967e16598272531264ea8262645b1a5b46881e78bc3e2d48ee",
+      "changed": true,
+      "removed": false,
+      "preserved_mode": "0o775",
+      "preserved_uid": 1000,
+      "preserved_gid": 1000
+    },
+    "usr/share/ucode/aredn/gpslock.uc": {
+      "before": "7f4603a4dafa408c73e32049702e8d5c9fee96ef304e606e295d189c01ca3f72",
+      "after": "5545854a31ae91372052a4b402e822e83e8fd77452e95413c462ec6e517cfdbf",
+      "changed": true,
+      "removed": false,
+      "preserved_mode": "0o664",
+      "preserved_uid": 1000,
+      "preserved_gid": 1000
+    },
+    "usr/share/ucode/aredn/timestatus.uc": {
+      "before": "6f04d57cb93c435da2dcb4f59f8ad79c86a3a43ca93bf8726b3a2afb009c4def",
+      "after": "721042c87c93daa9e71417f38e8e9441b6ec0578abf768e7a1e8b4ba5e4771c7",
+      "changed": true,
+      "removed": false,
+      "preserved_mode": "0o664",
+      "preserved_uid": 1000,
+      "preserved_gid": 1000
+    },
+    "app/main/u-time-status.ut": {
+      "before": "49a7b9b996e04190f27fe77a817f9c61b0b07224ae046453a959628e95d0ef6d",
+      "after": null,
+      "changed": true,
+      "removed": true,
+      "preserved_mode": "0o644",
+      "preserved_uid": 0,
+      "preserved_gid": 0
+    },
+    "app/partial/time-status.ut": {
+      "before": "567e0d124d1c3d3904885bf1356cac0ce58ae0951a471a6ab2f677ee9d7357b8",
+      "after": null,
+      "changed": true,
+      "removed": true,
+      "preserved_mode": "0o644",
+      "preserved_uid": 0,
+      "preserved_gid": 0
+    }
+  }
+}

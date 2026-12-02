@@ -1,0 +1,374 @@
+{
+  "production_head": "9c3b8c10638e0a60f2b3cd93633a225b730ec60e",
+  "baseline": "c3fb154b808b10a29962c41a77302116ffaae7eb",
+  "native_node_checks": {
+    "upstream/gps-lock": 40,
+    "upstream/gps-lock-transport": 5,
+    "upstream/time-status": 81,
+    "upstream/gps-lock-manager": 32,
+    "upstream/gps-lock-render": 345,
+    "upstream/native-compile": 8,
+    "candidate/gps-lock": 40,
+    "candidate/gps-lock-transport": 5,
+    "candidate/time-status": 81,
+    "candidate/gps-lock-manager": 32,
+    "candidate/gps-lock-render": 345,
+    "candidate/native-compile": 8,
+    "upstream/time-status-cli": 8,
+    "candidate/time-status-cli": 8
+  },
+  "host_controls": {
+    "upstream_manager": 10,
+    "installed_manager": 10,
+    "real_loopback_socket_cases": 7,
+    "shell_baseline": 6,
+    "shell_candidate_and_hotplug": 12
+  },
+  "browser": {
+    "upstream": {
+      "statusViews": 1216,
+      "popupViews": 608,
+      "caseCount": 38,
+      "contrastIssues": [
+        {
+          "theme": "color-blind",
+          "state": "error",
+          "ratio": 2.7075116737604357,
+          "foreground": "rgb(240, 240, 240)",
+          "background": "rgb(187, 139, 0)"
+        },
+        {
+          "theme": "color-blind",
+          "state": "locked",
+          "ratio": 2.698670853207554,
+          "foreground": "rgb(240, 240, 240)",
+          "background": "rgb(57, 148, 253)"
+        }
+      ],
+      "nativeInteractions": {
+        "healthRefreshes": 3,
+        "dialogOpens": 3,
+        "interceptedSettingsPuts": 1,
+        "cancelDeletes": 1,
+        "removedRouteRequests": 0,
+        "staticDialog": true,
+        "pendingSettingsPreserved": true,
+        "doneCancel": true
+      },
+      "pageErrors": []
+    },
+    "installed_variant": {
+      "statusViews": 1216,
+      "popupViews": 608,
+      "caseCount": 38,
+      "contrastIssues": [
+        {
+          "theme": "color-blind",
+          "state": "error",
+          "ratio": 2.7075116737604357,
+          "foreground": "rgb(240, 240, 240)",
+          "background": "rgb(187, 139, 0)"
+        },
+        {
+          "theme": "color-blind",
+          "state": "locked",
+          "ratio": 2.698670853207554,
+          "foreground": "rgb(240, 240, 240)",
+          "background": "rgb(57, 148, 253)"
+        }
+      ],
+      "nativeInteractions": {
+        "healthRefreshes": 3,
+        "dialogOpens": 3,
+        "interceptedSettingsPuts": 1,
+        "cancelDeletes": 1,
+        "removedRouteRequests": 0,
+        "staticDialog": true,
+        "pendingSettingsPreserved": true,
+        "doneCancel": true
+      },
+      "pageErrors": []
+    }
+  },
+  "actual_native_http_replay": {
+    "scope": "offline replay of fresh actual HUB-5 native HTTP/CSS; no live settings writes",
+    "statusViews": 16,
+    "popupViews": 16,
+    "rows": [
+      {
+        "width": 320,
+        "theme": "light",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      },
+      {
+        "width": 320,
+        "theme": "dark",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      },
+      {
+        "width": 320,
+        "theme": "color-blind",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      },
+      {
+        "width": 320,
+        "theme": "high-contrast",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      },
+      {
+        "width": 375,
+        "theme": "light",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      },
+      {
+        "width": 375,
+        "theme": "dark",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      },
+      {
+        "width": 375,
+        "theme": "color-blind",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      },
+      {
+        "width": 375,
+        "theme": "high-contrast",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      },
+      {
+        "width": 768,
+        "theme": "light",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      },
+      {
+        "width": 768,
+        "theme": "dark",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      },
+      {
+        "width": 768,
+        "theme": "color-blind",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      },
+      {
+        "width": 768,
+        "theme": "high-contrast",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      },
+      {
+        "width": 960,
+        "theme": "light",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      },
+      {
+        "width": 960,
+        "theme": "dark",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      },
+      {
+        "width": 960,
+        "theme": "color-blind",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      },
+      {
+        "width": 960,
+        "theme": "high-contrast",
+        "timezone": "PST",
+        "fields": 12,
+        "healthRefreshes": 1,
+        "opens": 2,
+        "removedRoute": 0,
+        "doneCancel": true,
+        "staticSnapshot": true,
+        "snapshotChanged": true,
+        "passed": true
+      }
+    ],
+    "contrastIssues": [
+      {
+        "theme": "light",
+        "selector": ".time-status-details .i div:last-child",
+        "ratio": 2.294625941567639,
+        "fg": "rgb(160, 160, 160)",
+        "bg": "rgb(240, 240, 240)"
+      }
+    ],
+    "pageErrors": []
+  },
+  "deployment": {
+    "installed": true,
+    "source_hashes_verified": 10,
+    "removed_obsolete_templates": [
+      "app/main/u-time-status.ut",
+      "app/partial/time-status.ut"
+    ],
+    "configuration_hashes_unchanged_during_deployment": 32,
+    "earlier_native_location_updates_before_install": [
+      "/etc/config.mesh/aredn",
+      "/etc/config/aredn"
+    ],
+    "boot_firmware_radio_unchanged": true,
+    "firewall_structure_restored": true,
+    "gpsd_rule_side_effect": [
+      "883"
+    ],
+    "native_manager_pid_unchanged": true,
+    "service_changes": {
+      "gpsd/instance1": {
+        "before": {
+          "pid": 4668,
+          "running": true
+        },
+        "after": {
+          "pid": 31638,
+          "running": true
+        }
+      },
+      "uhttpd/instance1": {
+        "before": {
+          "pid": 1473,
+          "running": true
+        },
+        "after": {
+          "pid": 31323,
+          "running": true
+        }
+      }
+    },
+    "metadata_preserved": true,
+    "new_render_runtime_errors": [],
+    "live_settings_writes": false,
+    "manual_clock_change": false,
+    "physical_receiver_fault_test": false,
+    "rollback": "sh /tmp/whenandwhere-validation-20261201/rollback.sh",
+    "rollback_exercised_on_first_attempt": true
+  },
+  "scopes": {
+    "direct_live_browser_capture": false,
+    "captured_native_http_replay": true,
+    "fixtures_are_simulated": true,
+    "firmware_build": false,
+    "manual_pc_clock_setting": false,
+    "physical_fault_unplug_reboot": false
+  }
+}

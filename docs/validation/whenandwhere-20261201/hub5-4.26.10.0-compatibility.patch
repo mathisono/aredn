@@ -1,0 +1,161 @@
+--- a/files/app/main/status/e/time.ut
++++ b/files/app/main/status/e/time.ut
+@@ -39 +39 @@
+-        const nt = match(request.args.timezone, /^(.*) (.*)$/);
++        const nt = match(request.args.timezone, /^(.*)\t(.*)$/);
+@@ -89 +89,10 @@
+-const tzlist = timezones.getTimezoneList();
++const tz_db_names = [];
++const f = fs.open("/etc/zoneinfo");
++if (f) {
++    for (let l = f.read("line"); length(l); l = f.read("line")) {
++        l = rtrim(l);
++        const nt = split(l, "\t");
++        push(tz_db_names, { name: nt[0], value: l });
++    }
++    f.close();
++}
+@@ -106 +114,0 @@
+-
+@@ -129,2 +137,2 @@
+-                        for (let name in tzlist) {
+-                            print(`<option value="${name} ${tzlist[name].tz}" ${name == time_zone_name ? "selected" : ""}>${name}</option>`);
++                        for (let i = 0; i < length(tz_db_names); i++) {
++                            print(`<option value="${tz_db_names[i].value}" ${tz_db_names[i].name == time_zone_name ? "selected" : ""}>${tz_db_names[i].name}</option>`);
+@@ -189,11 +197,16 @@
+-        <div class="cols">
+-            <div>
+-                <div class="o">GPS Time</div>
+-                <div class="m">Use local or network GPS to set time</div>
+-            </div>
+-            <div style="flex:0">
+-                {{_R("switch", { name: "gps_enable", value: uciMesh.get("aredn", "@time[0]", "gps_enable") === "1" })}}
+-            </div>
+-        </div>
+-        {{_H("Use either a local GPS devices to set the time, or search for a GPS device on another local node, and use its
+-        GPS to set our time.")}}
++        {{_R("dialog-advanced")}}
++        <div>
++        {% if (includeAdvanced) { %}
++            <div class="cols">
++                <div>
++                    <div class="o">GPS Time</div>
++                    <div class="m">Use local or network GPS to set time</div>
++                </div>
++                <div style="flex:0">
++                    {{_R("switch", { name: "gps_enable", value: uciMesh.get("aredn", "@time[0]", "gps_enable") === "1" })}}
++                </div>
++            </div>
++            {{_H("Use either a local GPS devices to set the time, or search for a GPS device on another local node, and use its
++            GPS to set our time.")}}
++        {% } %}
++        </div>
+--- a/files/app/resource/css/user.css
++++ b/files/app/resource/css/user.css
+@@ -369 +369 @@
+-/* Time status uses the firmware badge colors. */
++/* GPS lock badge added by mathisono (2026); matches the firmware badge. */
+--- a/files/usr/local/mgr/gps.uc
++++ b/files/usr/local/mgr/gps.uc
+@@ -3 +3 @@
+- * Copyright (C) 2022-2026 Tim Wilkinson
++ * Copyright (C) 2022-2025 Tim Wilkinson
+@@ -37,2 +37,2 @@
+-const TIMESYNC = "/tmp/timesync";
+-const LOCSYNC = "/tmp/locsync";
++
++// GPS status badge support by mathisono (2026). Reload with the native task.
+@@ -42 +41,0 @@
+-let syncid;
+@@ -55,0 +55 @@
++
+@@ -61 +61 @@
+-        if (!timestatus.recordGps(syncid, gps, outcome)) {
++        if (!timestatus.recordGps("gps", gps, outcome)) {
+@@ -89,12 +89,7 @@
+-    if (c.get("aredn", "@time[0]", "gps_enable") == "1") {
+-        if (j?.time) {
+-            const result = system(`/bin/date -u -s '${j.time}' > /dev/null 2>&1`);
+-            fs.writefile(TIMESYNC, syncid);
+-            recordClockUpdate(result === 0 ? "success" : "failed");
+-        }
+-        else {
+-            if (fs.readfile(TIMESYNC) === syncid) {
+-                fs.unlink(TIMESYNC);
+-            }
+-            recordClockUpdate("no-time");
+-        }
++    if (c.get("aredn", "@time[0]", "gps_enable") == "1" && j?.time) {
++        const result = system(`/bin/date -u -s '${j.time}' > /dev/null 2>&1`);
++        fs.writefile("/tmp/timesync", "gps");
++        recordClockUpdate(result === 0 ? "success" : "failed");
++    }
++    else if (c.get("aredn", "@time[0]", "gps_enable") == "1") {
++        recordClockUpdate("no-time");
+@@ -104,11 +99,10 @@
+-    if (c.get("aredn", "@location[0]", "gps_enable") == "1") {
+-        if (j?.lat && j?.lon) {
+-            const clat = 1 * c.get("aredn", "@location[0]", "lat");
+-            const clon = 1 * c.get("aredn", "@location[0]", "lon");
+-            if (math.abs(clat - j.lat) > CHANGEMARGIN || math.abs(clon - j.lon) > CHANGEMARGIN) {
+-                log.syslog(log.LOG_NOTICE, `Updating lat/lon: ${j.lat},${j.lon}`);
+-                // Calculate gridsquare from lat/lon
+-                const alat = j.lat + 90;
+-                const flat = 65 + int(alat / 10);
+-                const slat = int(alat % 10);
+-                const ulat = 97 + int((alat - int(alat)) * 60 / 2.5);
++    if (c.get("aredn", "@location[0]", "gps_enable") == "1" && j?.lat && j?.lon) {
++        const clat = 1 * c.get("aredn", "@location[0]", "lat");
++        const clon = 1 * c.get("aredn", "@location[0]", "lon");
++        if (math.abs(clat - j.lat) > CHANGEMARGIN || math.abs(clon - j.lon) > CHANGEMARGIN) {
++            log.syslog(log.LOG_NOTICE, `Updating lat/lon: ${j.lat},${j.lon}`);
++            // Calculate gridsquare from lat/lon
++            const alat = j.lat + 90;
++            const flat = 65 + int(alat / 10);
++            const slat = int(alat % 10);
++            const ulat = 97 + int((alat - int(alat)) * 60 / 2.5);
+@@ -116,4 +110,4 @@
+-                const alon = j.lon + 180;
+-                const flon = 65 + int(alon / 20);
+-                const slon = int((alon / 2) % 10);
+-                const ulon = 97 + int((alon - 2 * int(alon / 2)) * 60 / 5);
++            const alon = j.lon + 180;
++            const flon = 65 + int(alon / 20);
++            const slon = int((alon / 2) % 10);
++            const ulon = 97 + int((alon - 2 * int(alon / 2)) * 60 / 5);
+@@ -121 +115 @@
+-                const gridsquare = sprintf("%c%c%d%d%c%c", flon, flat, slon, slat, ulon, ulat);
++            const gridsquare = sprintf("%c%c%d%d%c%c", flon, flat, slon, slat, ulon, ulat);
+@@ -123,15 +117,12 @@
+-                // Update location information
+-                c.set("aredn", "@location[0]", "lat", j.lat);
+-                c.set("aredn", "@location[0]", "lon", j.lon);
+-                c.set("aredn", "@location[0]", "gridsquare", gridsquare);
+-                c.commit("aredn");
+-                const cm = uci.cursor("/etc/config.mesh");
+-                cm.set("aredn", "@location[0]", "lat", j.lat);
+-                cm.set("aredn", "@location[0]", "lon", j.lon);
+-                cm.set("aredn", "@location[0]", "gridsquare", gridsquare);
+-                cm.commit("aredn");
+-            }
+-            fs.writefile(LOCSYNC, syncid);
+-        }
+-        else if (fs.readfile(LOCSYNC) === syncid) {
+-            fs.unlink(LOCSYNC);
++            // Update location information
++            c.set("aredn", "@location[0]", "lat", j.lat);
++            c.set("aredn", "@location[0]", "lon", j.lon);
++            c.set("aredn", "@location[0]", "gridsquare", gridsquare);
++            c.commit("aredn");
++            const cm = uci.cursor("/etc/config.mesh");
++            cm.set("aredn", "@location[0]", "lat", j.lat);
++            cm.set("aredn", "@location[0]", "lon", j.lon);
++            cm.set("aredn", "@location[0]", "gridsquare", gridsquare);
++            cm.commit("aredn");
++
++            fs.writefile("/tmp/locsync", "gps");
+@@ -162,4 +152,0 @@
+-            syncid = "gps";
+-        }
+-        else {
+-            syncid = "network gps";

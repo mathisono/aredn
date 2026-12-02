@@ -1,0 +1,531 @@
+[
+  {
+    "name": "gps-disabled",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync"
+    ],
+    "stats": []
+  },
+  {
+    "name": "gps-no-receiver",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json"
+    ],
+    "stats": []
+  },
+  {
+    "name": "gps-discovery",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json"
+    ],
+    "stats": []
+  },
+  {
+    "name": "gps-discovery-expired",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json"
+    ],
+    "stats": []
+  },
+  {
+    "name": "gps-waiting",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json",
+      "/tmp/gps-time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "gps-2d-unverified",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json",
+      "/tmp/gps-time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "gps-3d-unverified",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json",
+      "/tmp/gps-time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "gps-success",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json",
+      "/tmp/gps-time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "gps-failed",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json",
+      "/tmp/gps-time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "gps-lost-fix",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json",
+      "/tmp/gps-time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "gps-unplugged-fixture",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json",
+      "/tmp/gps-time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "gpsd-unavailable-fixture",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json",
+      "/tmp/gps-time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "gps-network",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json",
+      "/tmp/gps-time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "gps-history-no-marker",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json"
+    ],
+    "stats": []
+  },
+  {
+    "name": "gps-disabled-history",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "gps-stale",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json",
+      "/tmp/gps-time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "gps-future",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json",
+      "/tmp/gps-time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "gps-malformed",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json"
+    ],
+    "stats": []
+  },
+  {
+    "name": "gps-missing",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json"
+    ],
+    "stats": []
+  },
+  {
+    "name": "ntp-marker-only",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "ntp-only",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "ntp-old",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "ntp-daemon",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "ntp-unsynced",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "ntp-missing-stratum",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "ntp-daemon-stale",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "ntp-and-gps",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json",
+      "/tmp/time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "ntp-and-gps-error",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json",
+      "/tmp/time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "ntp-future",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "ntp-marker-mismatch",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "ntp-malformed",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "ntp-ipv6-long",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "ntp-hostname-long",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "gps-escaped",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json",
+      "/tmp/gps-time-sync-status.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "source-unknown",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "pc-disabled",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "pc-and-gps",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  },
+  {
+    "name": "pc-and-gps-error",
+    "dynamicModules": 0,
+    "reads": [
+      "/proc/uptime",
+      "/proc/loadavg",
+      "/proc/meminfo",
+      "/tmp/timesync",
+      "/tmp/gps-lock.json"
+    ],
+    "stats": [
+      "/tmp/timesync"
+    ]
+  }
+]
