@@ -1,0 +1,10 @@
+bf075fb39127d4cba6c58ee2ea7cd23a69bf929cc143f8980ba1e5d88f77f40d  /app/partial/health.ut
+0d5dc5144920062b2b17360cdbb50f1d916a22106c224ae5ff3d35a61894336f  /app/resource/css/user.css
+441c38507e733dc29bf5ca3e2780fcd32d077b747fb66f5dff595d7c72556471  /usr/local/mgr/gps.uc
+ceb55f578fabc8bc95ac6d6085238715e0fc34c1f141d86f139a2b726bf8483c  /usr/local/mgr/manager
+660e1b50766a1fbfb9ece9969d77ba392726b54c285a73666dabc2f4b5a99c4f  /usr/share/ucode/aredn/hardware.uc
+106ee1a533253e4118c629c78c629af8cb2a0c34b03a23ca2c1b801ebeaf212b  /usr/share/ucode/aredn/gpslock.uc
+72ad67b9f99c6a20269385184fdb6a68ca3713385de367a4ae16e5ea67f12a1a  /usr/share/ucode/aredn/timestatus.uc
+bfc1f988fbeb408bdb12e1bfe37dc52edf577da27a23d0ec5fa7aae8125190f5  /usr/local/bin/aredn-time-status
+a53af02b0fb8fc00b97b3b4f6ed0571a1115477d579931967f16399307ac5b6c  /etc/hotplug.d/ntp/20-time-status
+b6a6abaf9203bdbfd96bfa0ab59f7474365b06bb6dc239de29d8df3799f28203  /etc/cron.daily/update-clock

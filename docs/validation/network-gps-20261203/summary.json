@@ -1,0 +1,131 @@
+{
+  "production_head": "3603287bfed33db6e00b71351fd37739e38cfc3f",
+  "firmware": "4.26.10.0",
+  "scope": "offline replay of actual node HTTP/CSS; physical states are real, not simulated",
+  "pairs": 48,
+  "passed": 48,
+  "states": [
+    "network",
+    "ntp-with-network-gps",
+    "physical-outage"
+  ],
+  "widths": [
+    320,
+    375,
+    768,
+    960
+  ],
+  "themes": [
+    "light",
+    "dark",
+    "color-blind",
+    "high-contrast"
+  ],
+  "page_errors": 0,
+  "contrast_issues": 0,
+  "screenshots": [
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-popup-color-blind-375.png",
+      "sha256": "a53aac38496fb3f58d241990c9037daaaa9d8cc167c83a1549198b35840f400e"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-popup-color-blind-960.png",
+      "sha256": "372df9acce079bd1ade633816ef897653d73f41b2642a2ee5f41df40f1ef5078"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-popup-dark-375.png",
+      "sha256": "bfa6c7cb0f732ea001ec9ee8cb11dc091ae1eb224bec5747df5703b0dd529d3a"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-popup-dark-960.png",
+      "sha256": "2ecb2e4d56fb175bed04ed9034d45448bd1a616e892eb1e5688f59a870671a62"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-popup-high-contrast-375.png",
+      "sha256": "839eeda3663d844760f54990b48dbdf9d8bb3b757515b9c7db17b2af58b87d1d"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-popup-high-contrast-960.png",
+      "sha256": "43619f9238f4aeefcb7ef4425e1e40acf3865593054d0c5e7526df352c59c8f5"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-popup-light-375.png",
+      "sha256": "02b385945b2a70fe426c1c9189d126f74caa2f90de190762f82b7ecb743c8a55"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-popup-light-960.png",
+      "sha256": "ea222f8abccdf0fb4434d85642eb3a5252ebe6de9cc0e0edc52582edc32d8dfc"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-status-color-blind-375.png",
+      "sha256": "e24201885394bf87ae6b401332ba53f830704578054f9c4cea93d2398c875ce4"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-status-color-blind-960.png",
+      "sha256": "768e9a0f508c99f88990acdbdd302ed5af6a049562fc242206933f66f737ed3f"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-status-dark-375.png",
+      "sha256": "f28452a3bbb9c1def76bea67b6c8d23b9c93b8cf546eb2f7c8133ab8c874f228"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-status-dark-960.png",
+      "sha256": "f34711549ffdb79f419da3a90c014e226f9d455237fa3096f21f9cb5f098eff5"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-status-high-contrast-375.png",
+      "sha256": "f328e70b9a806e5be065a461743de8547690c47fce7774658e525a09ed8a0b72"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-status-high-contrast-960.png",
+      "sha256": "925623c6fba9a7e407134c485b0929da81ca12a38b7c2003c1962ad6f14d17fb"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-status-light-375.png",
+      "sha256": "687afe5702b4d7c7958817fd81a540fbf27e4b56a6d9224aad0f0a252c0a2b60"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/network/hub5-http-status-light-960.png",
+      "sha256": "ba3215f5b127bb4b0971b475225e0d049c3c73862acb5d0ebf70fe449ef3e02f"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/ntp-with-network-gps/hub5-http-popup-light-375.png",
+      "sha256": "20690a2847f22a4a7e6677aebd13e82c4dea381611d178a155135e550099c37d"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/ntp-with-network-gps/hub5-http-popup-light-960.png",
+      "sha256": "1d1cadf0d4da0ef8027ffeea1d084863b2c06a6e24d4cce09b326a85a37940b8"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/ntp-with-network-gps/hub5-http-status-light-375.png",
+      "sha256": "99ff9274b73e18a0c0b8040ccc5813cc166c22599c40086ca55c6e7801d80517"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/ntp-with-network-gps/hub5-http-status-light-960.png",
+      "sha256": "88dd2852bd86c21c7ff7d2208dbfc92611b32c63dcb990c23c4155b879a22180"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/physical-outage/hub5-http-popup-light-375.png",
+      "sha256": "93b6a8cec2d62dc74efb9d834dd21344d23c46f86d793151accb3ca1b8b63f05"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/physical-outage/hub5-http-popup-light-960.png",
+      "sha256": "4a8b1fd7decf3bc4ebb5aa46f78e1efd2fa35917ce35e83bbc114ca9fa741f06"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/physical-outage/hub5-http-status-light-375.png",
+      "sha256": "f964352334d9415cfc1cb6b6fc2a28cabddb6c89dfc32c96dbb2d8f5f10adef6"
+    },
+    {
+      "file": "docs/images/network-gps-20261203/physical-outage/hub5-http-status-light-960.png",
+      "sha256": "b6624a94ac8cb31cbf4c8684a72d2848fadac981469a49a5abf401aabcec8ef7"
+    }
+  ],
+  "network_clock_update_verified": true,
+  "uncommanded_restart": true,
+  "restart_cause": "unconfirmed",
+  "owner_denied_reboot_or_power_cycle": true,
+  "uninterrupted_handoff_qualified": false,
+  "controlled_reboot_qualified": false,
+  "production_changes_in_this_followup": false
+}
