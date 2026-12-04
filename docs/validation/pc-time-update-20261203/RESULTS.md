@@ -1,0 +1,7 @@
+# PC update date/time
+
+Production commit 9dbbbb24 adds a successful-PC-update receipt in RAM, atomically written after the native clock command and marker write succeed. Failed clock commands do not change the marker or timestamp. Successful changes discard the older PC receipt before attempting new metadata, so metadata failures cannot reuse an old timestamp. The UI validates version, kind, monotonic chronology and marker mtime before displaying the UTC timestamp and elapsed age in the existing Time status fields. Legacy markers remain unverified. GPS/NTP do not inherit PC history. The receipt is transient and clears on reboot; it establishes command success, not independent clock accuracy.
+
+Fresh verification: 81 source/history checks, 29 mocked timestamp/handler checks (success, clock failure, marker failure, invalid bounds, corrupt/future/mismatched receipts and atomic write/rename failures), 355 actual-template checks, 8 compilation checks, 192 status and 96 popup browser views across four themes/four widths, and 9 Sync/Cancel browser interactions across three timezones. No live clock or node writes. git diff --check passed.
+
+Screenshots in ../../images/pc-time-update-20261203 are simulated actual-template Chromium renders for 9dbbbb24, not live-node captures. Fixture timestamp 2026-12-04 04:00:00 UTC and 10-second age are synthetic. PC is the last source, with independent local GPS lock. No separate PC section or long explanatory paragraph remains.
